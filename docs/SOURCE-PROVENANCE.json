@@ -1,0 +1,373 @@
+{
+  "snapshotDate": "2026-12-10",
+  "copiedSources": [
+    {
+      "file": "central/src/admin-console.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/admin-console.mjs",
+      "originalSha256": "5b1db3eedc75e87ba212b797e41389c5679de1a69a247f8d776fbd92c0a55966"
+    },
+    {
+      "file": "central/src/admin.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/admin.mjs",
+      "originalSha256": "a76076e27b463600f5ada41390576045e3b14cd4d35386e4ed385f12618123e6"
+    },
+    {
+      "file": "central/src/audio.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/audio.mjs",
+      "originalSha256": "4c98ca0994da288a8cfe4f60cf6bc05f02d0583632d7501b31c31df40400a197"
+    },
+    {
+      "file": "central/src/bambu/bambu-status.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/bambu/bambu-status.mjs",
+      "originalSha256": "a84a80ebc0304a6abb7c143c9793ab174440f04c01369e017836255a7c4d550e"
+    },
+    {
+      "file": "central/src/bambu/cloud-account.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/bambu/cloud-account.mjs",
+      "originalSha256": "d464c764b0cef58be9da5953f60b2170eca7da33a65a20d42e6d7f1b8907fa03"
+    },
+    {
+      "file": "central/src/bambu/monitor.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/bambu/monitor.mjs",
+      "originalSha256": "23ca96623b462a5388022736eddd17e171955e80df1df3f68ccb7e2789c95ec1"
+    },
+    {
+      "file": "central/src/bambu/relay-client.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/bambu/relay-client.mjs",
+      "originalSha256": "9cf7673ba9f103f202fb25c5f5e1c2a507325aea0190fa22dd4f5ec77c018f60"
+    },
+    {
+      "file": "central/src/bambu-cloud.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/bambu-cloud.mjs",
+      "originalSha256": "d93037df67bf6b62f22a4d63ed13758ec7b418fffdb9e17b9df94c83b66f0546"
+    },
+    {
+      "file": "central/src/calendar-access.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/calendar-access.mjs",
+      "originalSha256": "305c28e59b467df566c2271c00c76092fd21a36905670a98a53271cb575536e7"
+    },
+    {
+      "file": "central/src/calendar-connect.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/calendar-connect.mjs",
+      "originalSha256": "68de2c2c7f90c3278227468e49a37182cb3eef372703324c80acc93ab12aa0d6"
+    },
+    {
+      "file": "central/src/client-lease.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/client-lease.mjs",
+      "originalSha256": "ea1b513859d017d7c109c9a928656cbaf715ea3672edb317bfcdc05d91810d42"
+    },
+    {
+      "file": "central/src/config.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/config.mjs",
+      "originalSha256": "6466f88b7bf8d4f1decf8616c4da00d60110a78c9747499bcb9c0bd30fa75c75"
+    },
+    {
+      "file": "central/src/conversation.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/conversation.mjs",
+      "originalSha256": "c2e6b3ef9d803e71ff6a362d8c6ac0199edff49158065d47bce6c82d9c54eb88"
+    },
+    {
+      "file": "central/src/data-lock.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/data-lock.mjs",
+      "originalSha256": "61c37e86a947a79016141c6f4414a7e832df3fd5a5b26fe57d7e723d7d3e6c48"
+    },
+    {
+      "file": "central/src/data-maintenance.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/data-maintenance.mjs",
+      "originalSha256": "12113e7843fb14cba8b551ee5c2445f59321ff320c20ea7d962844ec054d730f"
+    },
+    {
+      "file": "central/src/device-session-client.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/device-session-client.mjs",
+      "originalSha256": "3df4192bc5c21a5d9e3b9acf42bc077b107a7aa42bb5632b1d0c428d9ffda9b5"
+    },
+    {
+      "file": "central/src/display.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/display.mjs",
+      "originalSha256": "2c640e31d968a178cb514539b2b6995efaa3deed745b732c69959704d9a81204"
+    },
+    {
+      "file": "central/src/email-selection.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/email-selection.mjs",
+      "originalSha256": "af9a72824116940484a03b75534dfd7ad31dacf85423a71a897413d39b133119"
+    },
+    {
+      "file": "central/src/email.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/email.mjs",
+      "originalSha256": "d26accabca48588c2357aa715420639431ee97bc48a08242dff4bd6ac40ee5c8"
+    },
+    {
+      "file": "central/src/games.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/games.mjs",
+      "originalSha256": "e9c6451904e62ced7ca1498360293c15e905a5b260356d3e3b9d294e3cffdbcf"
+    },
+    {
+      "file": "central/src/ima-adpcm.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/ima-adpcm.mjs",
+      "originalSha256": "9c245ed9d6b4f62fef479fa6716d2a74f7b0177a2045cb222fbd7f495ec8925e"
+    },
+    {
+      "file": "central/src/integrations.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/integrations.mjs",
+      "originalSha256": "2a69bd29eeeb02b91cee3d8940cc8cf5a673ea73cfe461580f4947bb8b8b9462"
+    },
+    {
+      "file": "central/src/lab.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/lab.mjs",
+      "originalSha256": "5d4cb9df93f2b584a03daee16f09712a6b0fc497bb0e5cd7fd0511d4cb5e63e2"
+    },
+    {
+      "file": "central/src/music-relay.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/music-relay.mjs",
+      "originalSha256": "3c7eac25700cea96231168d2c8e35c09910347e871b5e87e283bba99e968568f"
+    },
+    {
+      "file": "central/src/panel.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/panel.mjs",
+      "originalSha256": "99a894982853cd6a49869d73fd9cfde10f3a85b6dac8ed3f587bf88ac92c18d9"
+    },
+    {
+      "file": "central/src/playback.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/playback.mjs",
+      "originalSha256": "09a042c8f4d14c0185e736fc6533a7fbf35a179e8d76c7ce2de842dae3475bad"
+    },
+    {
+      "file": "central/src/prepared-head-notices.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/prepared-head-notices.mjs",
+      "originalSha256": "d4680540cb3ed24a16f8e3dfefc5aa2a0fa851deabfe385f9918d9363caa7c25"
+    },
+    {
+      "file": "central/src/prepared-speech.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/prepared-speech.mjs",
+      "originalSha256": "6e16c22dd58902370adff2d44a53e68859a797d09292805fb8e9de443262f127"
+    },
+    {
+      "file": "central/src/printer-notice.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/printer-notice.mjs",
+      "originalSha256": "07e2925d4ce7d0275dda1bf078c351a5d5349472288fd135b01a1b75577e32b3"
+    },
+    {
+      "file": "central/src/printer-relay.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/printer-relay.mjs",
+      "originalSha256": "16063d0d78edbcca7b1921ef2e97a929e6a6ba1fc119063a34af836f1c594648"
+    },
+    {
+      "file": "central/src/printer-watch.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/printer-watch.mjs",
+      "originalSha256": "e164107d1012715f0a88fe14da53faa29ab2bae3343aaa94726a0f6d0dceef37"
+    },
+    {
+      "file": "central/src/profile-confirmation.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/profile-confirmation.mjs",
+      "originalSha256": "021422c0b271f1128a0caab2ed67a4858fdbca97818542d76a74358ff2df6eaf"
+    },
+    {
+      "file": "central/src/profile-resume.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/profile-resume.mjs",
+      "originalSha256": "98fe2d0c1b428c24f913d1857bc72aef3980843c78de645d3395e255da890e53"
+    },
+    {
+      "file": "central/src/providers.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/providers.mjs",
+      "originalSha256": "818fcf74e8fcbc6e4134a104236b44ff08220afddd9e6fc2a95bcbe1251a032c"
+    },
+    {
+      "file": "central/src/raspberry-transport.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/raspberry-transport.mjs",
+      "originalSha256": "099bea4784a34a1eaf2b6b311491572c491959469ce1244132d0b3c1c10655d1"
+    },
+    {
+      "file": "central/src/readings.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/readings.mjs",
+      "originalSha256": "99c757b86e1018f78f92a58e286fca5042c043b8960a1dc928fb5678993c2bda"
+    },
+    {
+      "file": "central/src/request-ledger.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/request-ledger.mjs",
+      "originalSha256": "e892dea536efd3069871c9799466b7803fdd4bba302954a6dd81d0b6b16c67c1"
+    },
+    {
+      "file": "central/src/runtime.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/runtime.mjs",
+      "originalSha256": "286ffb7424a9b238122b9cfd315bc4d809328a6bd5fee074ab3dfbd40582ceb7"
+    },
+    {
+      "file": "central/src/scheduler.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/scheduler.mjs",
+      "originalSha256": "13718ec8da21a142e90cbb506e5915b8f659630a5569eceb4bbc56dbe252f2f4"
+    },
+    {
+      "file": "central/src/server.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/server.mjs",
+      "originalSha256": "7aeacfffaeae1c643062dab3aba782c18300bf75b1da3748c288e3a43654aa8d"
+    },
+    {
+      "file": "central/src/session-coordinator.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/session-coordinator.mjs",
+      "originalSha256": "f43f9c684e729beefe05370bf44c578eaa6a9620824a7642c23e25451b25401b"
+    },
+    {
+      "file": "central/src/speaker-stream.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/speaker-stream.mjs",
+      "originalSha256": "5096e7c840833b4212a320a233d104dcdfc1a782d2edef8f82dde2b1f9f03004"
+    },
+    {
+      "file": "central/src/speech-style.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/speech-style.mjs",
+      "originalSha256": "8bc430729fef5e7d2fa62c2992f26a9579dc60ea852c736738630bd22dfb4a27"
+    },
+    {
+      "file": "central/src/start-independent.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/start-independent.mjs",
+      "originalSha256": "2f305fe3029b546895ee6b31eed8e66de92906d16592a1312420fea4b53bb1b2"
+    },
+    {
+      "file": "central/src/state.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/state.mjs",
+      "originalSha256": "f646fe17cfe1cf0daf82de236eff5921842906fedebc27aa57e209dd2924b972"
+    },
+    {
+      "file": "central/src/timing-window.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/timing-window.mjs",
+      "originalSha256": "c2205f1e50a696061a2be5e051a30c84e25385239836d8cd22d8a80e2d4f25d8"
+    },
+    {
+      "file": "central/src/tools.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/tools.mjs",
+      "originalSha256": "02b27bd43ddb1df76e51b25a083925856b4eb07f3e9d4ce8d17958bade3a4e4c"
+    },
+    {
+      "file": "central/src/twenty-questions.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/twenty-questions.mjs",
+      "originalSha256": "c4cb8739dba062628049c79eecebca78a7e430e104d11b167f557cccc3d271f1"
+    },
+    {
+      "file": "central/src/voice-input.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/voice-input.mjs",
+      "originalSha256": "fc9605d39c9058164c685ac77ab07e1be56fd8ed18f9b53298b2b4ccf137300e"
+    },
+    {
+      "file": "central/src/voice-stream.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/src/voice-stream.mjs",
+      "originalSha256": "ce803bc33c4acfdc98ea12d1064d7ce55d94aeb4569fd284e5880a17986efd54"
+    },
+    {
+      "file": "central/web/app.js",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/web/app.js",
+      "originalSha256": "dccf1ddb48d996c6380dc7ad875c6140fb866d2d0dbf7c05fc5a6b3d40a7e309"
+    },
+    {
+      "file": "central/web/diagnostics.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/web/diagnostics.mjs",
+      "originalSha256": "71cba0af9c14ee4103822b777730eb688a878298a4a4bef14c6efd85fc21720d"
+    },
+    {
+      "file": "central/web/index.html",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/web/index.html",
+      "originalSha256": "70ea096a838b162eacabaf51cb1d863162ef0367adc43123a23dd712f9670861"
+    },
+    {
+      "file": "central/web/lab-audio.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/web/lab-audio.mjs",
+      "originalSha256": "9ef99f01deaf324d46d3c1168b2c6d9792e98803cef4043b59fcf9a418262c13"
+    },
+    {
+      "file": "central/web/lab-worklet.js",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/web/lab-worklet.js",
+      "originalSha256": "2d00fe99869d9b73cec3ce5258825ba46d76ee7fe209b456ba6f6079678cdebb"
+    },
+    {
+      "file": "central/web/lab.css",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/web/lab.css",
+      "originalSha256": "80bb2c28895314c1bfba547193a2a1e6f98db2f85497e78bd6dfe200ce4cc067"
+    },
+    {
+      "file": "central/web/lab.html",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/web/lab.html",
+      "originalSha256": "c4255a615a6dc82cbd5e789df5ce6c40c9428f2931bc7818898247ead4fcd405"
+    },
+    {
+      "file": "central/web/lab.js",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/web/lab.js",
+      "originalSha256": "53a547a40348cfbea5fee91d423d213ef671d6f06b54e8d1e4af25b30b4b9b84"
+    },
+    {
+      "file": "central/web/maintenance.css",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/web/maintenance.css",
+      "originalSha256": "bc83fe2c3d0d04cd2f68ea05ab3a05a9b407774f56b4436bd34291661e244808"
+    },
+    {
+      "file": "central/web/maintenance.html",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/web/maintenance.html",
+      "originalSha256": "21124af6c4d41697fb759a75e743edc551df89afd4a8c511573fa772723f24d1"
+    },
+    {
+      "file": "central/web/maintenance.js",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/web/maintenance.js",
+      "originalSha256": "a6404d7a4623066e2089713f3f1f2ddb042ee287359d31ba04af2c712a2151ef"
+    },
+    {
+      "file": "central/web/style.css",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/web/style.css",
+      "originalSha256": "11774def7c34830922966ed0214ff6cc2a6be4fc990f6f5dc47400df40e5d98e"
+    },
+    {
+      "file": "central/package.json",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/package.json",
+      "originalSha256": "f0f73e696f7a9036f7107b70c9918b1beca46bac5de03047a24da4cbef174c16"
+    },
+    {
+      "file": "central/package-lock.json",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/app/package-lock.json",
+      "originalSha256": "b7bcd91418597e17ab77f9477c551c4b949c9d8914c8aee3db6ae20865c5a718"
+    },
+    {
+      "file": "raspberry/central-client.mjs",
+      "source": "output/aia-rasp-central-v27/pi/src/central-client.mjs",
+      "originalSha256": "0dac625c9cdf5b6bbc68c45814b35f4368895b9aae29104266a790bbe09612c2"
+    },
+    {
+      "file": "raspberry/services/display.py",
+      "source": "output/aia-rasp-central-v27/pi/services/display.py",
+      "originalSha256": "fbd62d2a21f4993446bcd91901b092d01796d37a001b489b71f0be3bcde5ce2a"
+    },
+    {
+      "file": "raspberry/services/bluetooth-api.mjs",
+      "source": "output/aia-rasp-central-v27/pi/services/bluetooth-api.mjs",
+      "originalSha256": "eff93c8c3c4ea52dbe80936bc38ab049721e306a5537c9ad5f26adfd809868ce"
+    },
+    {
+      "file": "raspberry/services/native-media.mjs",
+      "source": "output/aia-rasp-central-v27/pi/services/native-media.mjs",
+      "originalSha256": "bae591db0078a60f44f940795ff64c6b199b5101d1a061768afa3a290fd2b1f0"
+    },
+    {
+      "file": "central/test/prepared-notices.test.mjs",
+      "source": "output/aia-avisos-nao-bloqueantes-v17/central/test/prepared-notices.test.mjs",
+      "originalSha256": "0e47648f11ee57bc2f5b516e9ad488372816ab6c1a382e4d6d9b4de3a97997d3"
+    }
+  ],
+  "excluded": [
+    "private configuration and tokens",
+    "OAuth state and accounts",
+    "flash images and backups",
+    "C13 raster/model assets without established redistribution rights",
+    "synthetic diagnostic PCM fixture",
+    "ROMs and game covers",
+    "Git history and deployment reports",
+    "entire head firmware source and integration code, including third-party wake/display material"
+  ],
+  "notes": [
+    "The central is derived from the published v17 source; v28 music/Pi transport is already part of that tree.",
+    "The Pi adapter is an earlier v27 reference, not a claim that all subsequent player fixes are public.",
+    "Public-package edits remove personal configuration and add portable examples and offline tests.",
+    "Public release v03 excludes all head source. firmware/README.md contains only a distribution-status explanation; no wake-engine code, identifiers, models or binaries are included."
+  ],
+  "publicReleaseLicense": {
+    "identifier": "PolyForm-Noncommercial-1.0.0",
+    "scope": "Original AIA source code only; dependencies and mechanical STLs keep their separate licenses.",
+    "requiredNotice": "Copyright (c) 2026 Walterlan Da Silva Frazão",
+    "licenseTextSource": "https://github.com/polyformproject/polyform-licenses/blob/1.0.0/PolyForm-Noncommercial-1.0.0.md",
+    "licenseTextModified": false
+  }
+}
