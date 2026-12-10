@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AIA · Vamos conversar</title><link rel="stylesheet" href="/lab.css"></head>
+<body><header><a class="brand" href="/">AIA<span>LABORATÓRIO NO MAC</span></a><a class="back" href="/">Painel e lembranças ↗</a></header>
+<main>
+<section class="companion" aria-label="AIA no Mac"><div class="eyebrow">UMA CONVERSA, SEM PRESSA</div><h1>Estou por aqui.</h1><p class="intro">Inicie uma vez. Depois, é só conversar.<br>Não precisa repetir “Olá, AIA”.</p>
+<div class="face-shell"><canvas id="face" width="240" height="240" aria-label="Rosto animado da AIA"></canvas><div id="halo"></div></div>
+<div class="status-line"><span id="dot"></span><strong id="status" role="status">Microfone desligado</strong></div><p id="detail">Sua voz só é enviada depois de iniciar.</p><div class="meter" aria-label="Nível do microfone"><span id="level"></span></div>
+<div class="controls"><button id="start">Iniciar conversa</button><button id="pause" disabled>Pausar</button><button id="interrupt" class="quiet" disabled>Interromper fala</button></div>
+<div class="session-info"><span id="timer">00:00</span><span id="profile">Sem perfil selecionado</span></div><p class="device" id="input-device">Entrada e saída selecionadas no Mac</p>
+</section>
+<aside class="conversation"><div class="conversation-top"><h2>A conversa</h2><span>Voz e texto</span></div><div id="messages" role="log" aria-live="polite"><div class="empty" id="empty"><span>✦</span><h3>Podemos começar de qualquer assunto.</h3><p>“Como foi seu dia?”<br>“Vamos pensar em uma ideia?”<br>“Me conta uma história curtinha.”</p></div></div>
+<form id="text-form"><label for="text">Também pode escrever durante a sessão</label><div class="text-row"><input id="text" maxlength="2000" placeholder="Escreva para a AIA…" disabled required><button id="send" disabled aria-label="Enviar mensagem">↑</button></div></form>
+<details><summary>Ajustes da conversa</summary><label for="volume">Volume da voz <output id="volume-value">80%</output></label><input id="volume" type="range" min="0" max="100" value="80"><label class="check"><input type="checkbox" id="echo-mode">Pausar escuta enquanto ela fala</label><p>Use esse ajuste se a AIA ouvir a própria voz. No modo normal, você pode interrompê-la falando.</p><p>Para desligar o microfone, clique em <b>Pausar</b> ou diga <b>“pausar conversa”</b>. A sessão pausa após dois minutos sem fala ou 30 minutos de uso.</p></details>
+</aside>
+</main>
+<footer><p>Voz gerada por IA. Durante a sessão, o áudio é enviado à OpenAI e usa os créditos da sua API. O laboratório não salva gravações no Mac; lembranças continuam exigindo confirmação.</p><p>O rosto e a conversa usam o Mac. O ESP32 pode ficar desconectado.</p></footer>
+<script src="/lab.js" type="module"></script></body></html>
