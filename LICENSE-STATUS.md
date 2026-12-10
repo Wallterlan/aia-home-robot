@@ -10,13 +10,13 @@ This summary explains the selected standard license; it does not add or replace 
 
 ## Separate material and dependencies
 
-This licensing choice applies only to original AIA code and does not override any existing third-party copyright or license. Preserve third-party notices and use their applicable licenses. Runtime dependencies are installed through npm rather than copied into the public artifact. Their lockfile license metadata and upstream notices remain applicable: `ws` and `mqtt` are recorded as MIT; transitive dependencies have their own terms. The public TLS trust anchor is not a private key or a claim of ownership of that certificate.
+This licensing choice applies only to original AIA code and does not override any existing third-party copyright or license. Preserve third-party notices and use their applicable licenses. Runtime dependencies are installed through npm rather than copied into the public artifact. Their lockfile license metadata and upstream notices remain applicable: `ws` and `mqtt` are recorded as MIT; transitive dependencies have their own terms.
 
 Excluded pending provenance or redistribution permission:
 
-- C13 base 3D model and derived face raster images (`AiaFaceAssets.h`).
-- Alkove wake-engine static archive, model partition and SDK header.
-- Synthetic diagnostic voice PCM embedded in `DiagnosticFixture.h`.
+- The entire head firmware, including sketches, headers and integration code. This release does not distribute a partially separated head implementation.
+- Third-party wake-engine code, headers, models and binaries.
+- C13 model/raster artwork and embedded diagnostic voice audio.
 - Game ROMs, game covers and unrelated third-party media.
 
 The linked mechanical STL package is a separate work. Its existing MakerWorld Standard Digital File License/noncommercial restrictions are not changed by this software release. Free download does not remove those conditions. This repository does not contain a new STL license, nor does it license omitted assets, provider voices or third-party brands.

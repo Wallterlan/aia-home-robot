@@ -21,7 +21,7 @@ Imagine asking AIA to remind you about a routine, explain something while you wo
 
 | Area | What exists | What still needs proof |
 | --- | --- | --- |
-| Conversation | Streaming voice/text service, ESP32 head reference, profile and memory logic | Reliable end-to-end voice timing and capture on every target build |
+| Conversation | Streaming voice/text service, profile and memory logic | A redistributable head implementation and reliable end-to-end voice timing/capture on each target build |
 | Face and expression | The project's C13 face was tested separately on the head and Pi | Redistribution rights for the model/raster assets; they are not in this repository |
 | Routines | Timers, reminders, readings and profile-scoped scheduling in the service | Complete household acceptance and configuration by each builder |
 | E-mail | Gmail/Outlook authorization and read-only message integration code | Your own provider application and account consent; no creator accounts are included |
@@ -60,11 +60,11 @@ Real speech, AI services and connected accounts require your own credentials and
 | --- | --- | --- |
 | `central/` | Conversation server, state storage, integrations, scheduling, transport and maintenance UI source | Self-contained local mock service; tested offline |
 | `raspberry/` | Central adapter and selected display, audio and Bluetooth service references | Partial integration source, not an installable replica of the current Pi image |
-| `firmware/head-reference/` | Source derived from the installed ESP32-S3 AUD22 head firmware | Incomplete build: face assets, wake engine/model and diagnostic audio excluded |
+| `firmware/README.md` | Head distribution status and next steps | No head firmware, wake-engine code, model or binary is distributed |
 | `docs/` | Status, architecture, configuration, hardware and source provenance | English public documentation |
 | `tools/` | Publication allowlist and secret-pattern audit | Local checks; no upload or publishing |
 
-The head firmware is for the earlier GC9A01A round-display assembly. The v15 mechanical concept uses an ST7789 1.69-inch display. **Do not flash this reference expecting that display to work:** that hardware port is not implemented here.
+The separate historical head used a GC9A01A round display; the v15 mechanical concept uses an ST7789 1.69-inch display. Head firmware is not distributed in this release pending redistribution-rights review and a suitably licensed wake/display implementation. There is no head sketch or flash image to install from this repository.
 
 ## Build with evidence
 
