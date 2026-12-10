@@ -1,0 +1,20 @@
+{
+  "name": "aia-public-central-preview",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.13.1 <25"
+  },
+  "scripts": {
+    "configure": "node scripts/configure-demo.mjs",
+    "start": "node --env-file=.env src/start-independent.mjs",
+    "demo": "node --env-file=.env scripts/text-demo.mjs",
+    "test": "node --test test/public-smoke.test.mjs && node test/prepared-notices.test.mjs",
+    "maintenance": "node --env-file=.env src/admin-console.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.18.3",
+    "mqtt": "5.16.1"
+  },
+  "license": "PolyForm-Noncommercial-1.0.0"
+}
