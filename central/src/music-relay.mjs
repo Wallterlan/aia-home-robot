@@ -1,0 +1,11 @@
+import {timingSafeEqual} from 'node:crypto';
+const uuid=v=>typeof v==='string'&&/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/.test(v);
+const clean=v=>String(v??'').replace(/[\x00-\x1f\x7f]/g,'').slice(0,180);
+// One browser player at a time. This transports controls, never media/audio URLs.
+export class MusicRelay {
+ constructor(integrations,{token,clock=Date.now}={}){if(typeof token!=='string'||token.length<32)throw Error('music_credential_required');Object.assign(this,{integrations,token,clock});this.owner=null;this.until=0;this.sent=new Map();integrations.musicConnection=()=>this.status().connected;}
+ authorized(value){const a=Buffer.from(value||''),b=Buffer.from('Bearer '+this.token);return a.length===b.length&&timingSafeEqual(a,b);}
+ poll({playerId,state}){const now=this.clock();if(!uuid(playerId))throw Error('invalid_player');if(this.owner&&this.owner!==playerId&&now<this.until)return {ok:false,error:'another_player_active',commands:[]};if(this.owner!==playerId||now>=this.until){if(this.owner){for(const wait of [...this.integrations.musicPending.values()])wait.resolve({ok:false,error:'O player mudou ou ficou desconectado. Peça novamente.'});this.integrations.musicQueue=[];}this.sent.clear();this.owner=playerId;}this.until=now+10000;for(const [id,v] of this.sent)if(v<=now)this.sent.delete(id);const commands=this.integrations.musicPoll();for(const c of commands)this.sent.set(c.id,c.expiresAt);this.integrations.musicCanPlayQuery=state?.supportsNamedPlay===true;if(state&&typeof state==='object')this.integrations.musicState={title:clean(state.title),playing:state.playing===true,updatedAt:new Date(now).toISOString(),output:'browser'};return {ok:true,commands,output:'browser',leaseMs:10000};}
+ ack({playerId,id,result}){const now=this.clock(),expires=this.sent.get(id);if(this.owner!==playerId||now>=this.until||!expires||now>=expires||!result||typeof result!=='object')return {ok:false,error:'stale_or_unknown_command'};this.sent.delete(id);return {ok:this.integrations.musicAck(id,{ok:result.ok===true,title:clean(result.title),playing:result.playing===true,error:clean(result.error),searchOnly:result.searchOnly===true})};}
+ status(){return {configured:true,connected:!!this.owner&&this.clock()<this.until,output:'browser',esp32AudioSupported:false};}
+}
